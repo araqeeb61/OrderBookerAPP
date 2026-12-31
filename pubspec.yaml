@@ -1,0 +1,41 @@
+name: ledgerflow
+description: Offline-first product inventory, advance-payment sales ledger, and watermarked receipt generator with backup and CSV import.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  image_picker: ^1.1.2
+  file_picker: ^8.1.4
+  share_plus: ^10.1.3
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  fl_chart: ^0.69.2
+  uuid: ^4.5.1
+  connectivity_plus: ^6.1.1
+  csv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+dependency_overrides:
+  image: '>=4.3.0 <4.11.0'
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/app_icon.png
